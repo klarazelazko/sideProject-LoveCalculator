@@ -1,13 +1,14 @@
 # Love Calculator (Self-Taught Project)
 
-Simple web app built with HTML, CSS and JavaScript.
-Based on a YouTube tutorial, then extended with custom UI, animations and messages.
+A small Valentine’s-themed web app built with HTML, CSS and JavaScript.
+Originally based on a YouTube tutorial, then upgraded with custom styling, animations and playful messages.
 
-Generates a random “love compatibility” percentage between two names with an animated counter.
+It “calculates” a random love compatibility percentage between two names and displays it with a smooth animated counter — just for fun, not science 💘
+
 
 **💡 Why I built this**
 
-I followed a tutorial to learn JavaScript basics, then improved the project on my own by adding animations and styling. The goal was to practice DOM manipulation and build something more interactive.
+I followed a tutorial to learn JavaScript basics, then improved the project on my own by adding animations and styling. The goal was to practice DOM manipulation and build something more interactive and themed around Valentine’s vibes.
 
 
 **🚀 Features**
