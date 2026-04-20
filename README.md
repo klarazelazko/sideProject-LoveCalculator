@@ -1,38 +1,34 @@
 # Love Calculator (Self-Taught Project)
 
-Learning project based on a YouTube tutorial.  
-I followed the tutorial to understand the basics, then enhanced the project independently by adding animations, custom messages, and styling.
+Simple web app built with HTML, CSS and JavaScript.
+Based on a YouTube tutorial, then extended with custom UI, animations and messages.
 
-A fully functional web application built with HTML, CSS, and JavaScript.  
-Generates a random “love compatibility” percentage between two names with a smooth animated counter.
+Generates a random “love compatibility” percentage between two names with an animated counter.
 
----
+**💡 Why I built this**
 
-## 🚀 Features
-- Random love percentage generator (0–100%)
-- Animated percentage counter using `setInterval`
-- Personalized result message
-- Input handling and conditional validation
-- Romantic themed UI with background image
-- Centered layout with rounded content box
+I followed a tutorial to learn JavaScript basics, then improved the project on my own by adding animations and styling. The goal was to practice DOM manipulation and build something more interactive.
 
----
 
-## 🛠 Technologies
+**🚀 Features**
+- Random 0–100% result
+- Animated counter
+- Custom messages
+- Basic input validation
+- Simple themed UI
+
+**🛠 Technologies**
 - HTML5  
 - CSS3  
-- JavaScript (Vanilla JS)
+- JavaScript
 
----
-
-## 📚 What I Learned
-- DOM manipulation (`getElementById`)  
-- Event handling with `addEventListener`)  
-- Using `window.onload`  
-- Working with user input values  
-- Conditional logic  
-- Random number generation (`Math.random`)  
-- Creating animations with (`setInterval`)  
-- Updating UI dynamically
+**📚 What I Learned**
+- DOM manipulation
+- Events (addEventListener)
+- Inputs & validation
+- Conditionals
+- Math.random
+- setInterval animations
+- UI updates
 
 
